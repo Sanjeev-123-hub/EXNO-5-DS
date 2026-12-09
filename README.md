@@ -1,3 +1,7 @@
+# EXNO:5-DS
+# NAME : Sangeeth J
+# REG NO : 212225220089
+
 # EXNO-5-DS-DATA VISUALIZATION USING MATPLOT LIBRARY
 
 # Aim:
@@ -18,7 +22,119 @@ STEP 4:Apply the various data visualization tools wherever necessary.
 STEP 5:Include Necessary parameters in each functions.
 
 # Coding and Output:
- Include the necessary coding and corresponding screenshots
+~~~
+import pandas as pd
+import numpy as np
+import seaborn as sns
+import matplotlib.pyplot as plt
+marks=[13,45,63,78]
+student=['ABC','QOR','EFB','TOB']
+plt.plot(marks,student)
+plt.xlabel('Marks')
+plt.ylabel('Student name')
+plt.show()
+~~~
+<img width="816" height="537" alt="Screenshot 2026-08-24 162004" src="https://github.com/user-attachments/assets/90d1ac3d-5bd7-4f99-a08b-6d7cfdf912e9" />
+
+~~~
+student=['A','B','C','D']
+attendence=[90,85,73,88]
+plt.plot(attendence,student)
+plt.xlabel('Attendence')
+plt.ylabel('Student name')
+plt.show()
+~~~
+<img width="556" height="432" alt="download" src="https://github.com/user-attachments/assets/f85f0dab-8643-4a0e-ae52-e5226f396e18" />
+
+~~~
+x=[10,20,30,40,50]
+y=[100,200,300,400,500]
+plt.scatter(x,y,label='stars',color='green',marker='*',s=30)
+plt.show()
+~~~
+<img width="552" height="413" alt="download" src="https://github.com/user-attachments/assets/5769b661-e3d4-4c73-8338-ac7c6f70b6db" />
+
+~~~
+x=np.arange(0,15)
+y=np.arange(0,15)
+x
+y
+plt.scatter(x,y,c='r')
+plt.xlabel('X axis')
+plt.ylabel('y axis')
+plt.title('Scatter plot')
+plt.show()
+~~~
+<img width="563" height="453" alt="download" src="https://github.com/user-attachments/assets/b72829c4-b7dc-48f6-b2f8-1cfb2d948bf5" />
+
+~~~
+act=['eat','sleep','work','play']
+slices=[3,7,8,6]
+color=['r','y','g','b']
+plt.pie(slices,labels=act,colors=color,startangle=90,shadow=True,explode=(0.1,0.1,0.1,0.1),radius=1.2,autopct='%1.1f%%')
+plt.legend()
+plt.show()
+~~~
+<img width="452" height="415" alt="download" src="https://github.com/user-attachments/assets/93fc9039-71f7-42a4-a9e1-bed7504e4afb" />
+
+~~~
+x = [1, 2, 3, 4, 5]
+y1 = [10, 12, 14, 16, 18]
+y2 = [5, 7, 9, 11, 13]
+y3 = [2, 4, 6, 8, 10]
+plt.fill_between(x, y1, color='blue')
+plt.fill_between(x, y2, color='green')
+plt.plot(x, y1, color='red')
+plt.plot(x, y2, color='black')
+plt.legend(['y1','y2'])
+plt.show()
+~~~
+<img width="556" height="413" alt="download" src="https://github.com/user-attachments/assets/d2cd48fe-b9ab-479f-b55e-ca4153805ea4" />
+
+~~~
+height = [10, 24, 36, 40, 5]
+names = ['one', 'two', 'three', 'four', 'five']
+c1=['red', 'green']
+c2=['b', 'g']
+plt.bar (names, height, width=0.8, color=c1)
+plt.xlabel('x - axis')
+plt.ylabel('y - axis')
+plt.title('My bar chart!') 
+plt.show()
+~~~
+<img width="563" height="453" alt="download" src="https://github.com/user-attachments/assets/a41dcbdc-5363-462e-816d-8d4f4fbba741" />
+
+~~~
+x = [2,1,6,4,2,4,8,9,4,2,4,10,6,4,5,7,7,3,2,7,5,3,5,9,2,1]
+plt.hist(x, bins = 10, color='blue', alpha=0.5)
+plt.show()
+~~~
+<img width="534" height="413" alt="download" src="https://github.com/user-attachments/assets/6eb95fc5-c888-44b2-9239-49cf7a87d7bb" />
+
+~~~
+np.random.seed(0)
+data=np.random.normal(loc=0, scale=1, size=100)
+data
+fig, ax= plt.subplots()
+ax.boxplot(data)
+ax.set_xlabel('Data')
+ax.set_ylabel('Values')
+ax.set_title('Box Plot')
+~~~
+<img width="565" height="453" alt="download" src="https://github.com/user-attachments/assets/b7ae0bdb-217a-4919-b884-8dea82921c48" />
+
+# SUMMARY 
+
+
+1. This experiment focuses on performing Data Visualization using the Matplotlib Python library.
+2. First, the required libraries such as Pandas, NumPy, Seaborn and Matplotlib are imported.
+3. The given dataset is loaded and analyzed to understand the patterns in the data.
+4. Different visualization techniques such as Line Plot, Scatter Plot, Pie Chart and Bar Chart are implemented.
+5. Histogram and Box Plot are also used to display data distribution and identify outliers.
+6. These graphs help to understand the data easily through visual representation.
+7. Different labels, titles, colours and legends are added to make the graphs more understandable.
+8. Finally, all the data visualization techniques are successfully implemented using Matplotlib.
+
 
 # Result:
- Include your result here
+Thus, all the data visualization techniques of matplotlib has been implemented.
